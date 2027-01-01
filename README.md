@@ -1,26 +1,123 @@
-# Cybersecurity Student Portfolio — Python Flask + MySQL
+# 🔐 Cybersecurity Student Portfolio
 
-## Run on Windows
-1. Install Python 3.10+ and MySQL. XAMPP can provide MariaDB/MySQL-compatible database service; start MySQL in XAMPP. Apache is not needed for Flask.
-2. Open this folder in VS Code, then Terminal → New Terminal.
-3. Create a virtual environment: `py -m venv .venv`
-4. Activate in PowerShell: `.venv\\Scripts\\Activate.ps1`
-   If blocked, run `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass`, then activate again.
-   In Command Prompt use `.venv\\Scripts\\activate.bat`.
-5. Install dependencies: `py -m pip install -r requirements.txt`
-6. Open `http://localhost/phpmyadmin`, choose Import, select `database.sql`, and click Go.
-7. Default local DB settings are in `database.py`: host 127.0.0.1, port 3306, database cyber_portfolio, user root, blank password. If your database has a password, set environment variable `DB_PASSWORD`.
-8. Start: `py app.py`
-9. Visit `http://127.0.0.1:5000`.
+A professional and responsive personal portfolio website developed to showcase my profile, technical skills, projects, and journey as a Cybersecurity student.
 
-## Verify database
-Submit a test message using Contact. In phpMyAdmin open cyber_portfolio → messages → Browse. The test message should appear.
+This project demonstrates frontend development, Python backend programming, and Oracle database integration.
 
-## Customize
-Edit `templates/index.html` to update name, email, education, skills and project descriptions. Keep claims accurate.
+## 🚀 About the Project
 
-## GitHub
-Do not commit passwords, .env files, secret keys or real visitor data. `.gitignore` excludes common local files.
+The Cybersecurity Student Portfolio is a personal website designed to present my academic background, technical knowledge, skills, and projects in one place.
 
-## Hosting
-Use a provider that supports Python WSGI applications and a MySQL-compatible database. Configure DB_HOST, DB_PORT, DB_NAME, DB_USER, DB_PASSWORD and SECRET_KEY as environment variables in the hosting dashboard. Use a production WSGI server such as `gunicorn app:app`; do not use Flask's debug server in production. GitHub Pages cannot run Flask.
+It includes a contact form that allows visitors to submit messages, which are processed using Python Flask and stored in an Oracle Database.
+
+## 🛠️ Technologies Used
+
+### Frontend
+- HTML5 – Website structure
+- CSS3 – Styling and responsive design
+- JavaScript – Interactive functionality
+
+### Backend
+- Python 3.13 – Backend programming
+- Flask – Python web framework
+
+### Database
+- Oracle Database 21c – Database management
+- SQL – Database queries and operations
+- Python-oracledb – Python and Oracle connectivity
+
+### Development Tools
+- Visual Studio Code
+- Git
+- GitHub
+- SQL*Plus
+
+## ✨ Features
+
+- Professional personal portfolio
+- About Me section
+- Technical skills showcase
+- Projects showcase
+- Responsive website design
+- Interactive user interface
+- Contact form
+- Python Flask backend integration
+- Oracle database connectivity
+- Contact message storage
+
+## 📂 Project Structure
+
+```text
+cybersecurity-portfolio-flask/
+│
+├── app.py
+├── database.py
+├── database.sql
+├── requirements.txt
+│
+├── static/
+│   ├── css/
+│   ├── js/
+│   └── images/
+│
+├── templates/
+│   └── index.html
+│
+├── .gitignore
+└── README.md
+```
+
+## ⚙️ Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/YOUR-USERNAME/cybersecurity-student-portfolio.git
+```
+
+### 2. Navigate to the Project Folder
+
+```bash
+cd cybersecurity-student-portfolio
+```
+
+### 3. Create a Virtual Environment
+
+```bash
+python -m venv .venv
+```
+
+### 4. Activate the Virtual Environment
+
+For Windows PowerShell:
+
+```powershell
+.\.venv\Scripts\Activate
+```
+
+### 5. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 6. Configure Oracle Database
+
+- Install and configure Oracle Database 21c.
+- Ensure the `XEPDB1` service is running.
+- Configure the database connection credentials.
+- Create the required database user and tables using the provided SQL scripts.
+
+**Note:** Use your own database credentials. Never upload passwords or sensitive configuration details to GitHub.
+
+### 7. Run the Application
+
+```bash
+python app.py
+```
+
+### 8. Open in Browser
+
+```text
+http://127.0.0.1:5000
+```
